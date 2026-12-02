@@ -2,7 +2,7 @@
 site_name = "TestMultipleChoiceQuestion"
 site_url = "https://richelbilderbeek.github.io/TestMultipleChoiceQuestion/"
 repo_url = "https://github.com/richelbilderbeek/TestMultipleChoiceQuestion"
-edit_uri = "blob/master/docs/"
+edit_uri = "blob/main/docs/"
 
 nav = [
   { "Start" = "README.md"},
